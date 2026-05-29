@@ -1,0 +1,106 @@
+export default function AudiLeadResponseGenerator() {
+  return (
+    <div className="min-h-screen bg-gray-100 p-6">
+      <div className="max-w-5xl mx-auto bg-white rounded-3xl shadow-xl p-8">
+        <h1 className="text-4xl font-bold mb-2">Niello Audi Lead Response Generator</h1>
+        <p className="text-gray-600 mb-8">
+          Paste a customer lead summary below and generate personalized text messages, emails, and call scripts.
+        </p>
+
+        <div className="grid grid-cols-1 gap-6">
+          <div>
+            <label className="block text-sm font-semibold mb-2">Customer Lead Summary</label>
+            <textarea
+              className="w-full h-48 border rounded-2xl p-4 focus:outline-none focus:ring-2 focus:ring-black"
+              placeholder="Paste CRM summary here..."
+              defaultValue={`Interested in a 2023 Audi Q8 Premium Plus with 27,000 miles. Name is Veronica Klein. Interested in pricing and availability.`}
+            />
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <button className="bg-black text-white rounded-2xl py-4 font-semibold hover:opacity-90 transition">
+              Generate Text Message
+            </button>
+
+            <button className="bg-black text-white rounded-2xl py-4 font-semibold hover:opacity-90 transition">
+              Generate Email
+            </button>
+
+            <button className="bg-black text-white rounded-2xl py-4 font-semibold hover:opacity-90 transition">
+              Generate Call Script
+            </button>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mt-4">
+            <div className="border rounded-2xl p-4 bg-gray-50">
+              <h2 className="font-bold text-lg mb-3">Text Message</h2>
+              <div className="text-sm whitespace-pre-wrap text-gray-700">
+{`Hi Veronica, this is Gaven Collins with Niello Audi. Thank you for your interest in the 2023 Audi Q8 Premium Plus.
+
+The Q8 is an incredible SUV and I'd be happy to answer any questions or send over additional details. Let me know if you'd like to schedule a time to come take a closer look!`}
+              </div>
+            </div>
+
+            <div className="border rounded-2xl p-4 bg-gray-50">
+              <h2 className="font-bold text-lg mb-3">Email</h2>
+              <div className="text-sm whitespace-pre-wrap text-gray-700">
+{`Subject: Your Inquiry on the 2023 Audi Q8 Premium Plus
+
+Hi Veronica,
+
+Thank you for your interest in the 2023 Audi Q8 Premium Plus.
+
+The Q8 offers an incredible balance of luxury, performance, technology, and comfort. I'd be happy to provide additional details on the vehicle, including features, availability, and financing or lease options.
+
+Please feel free to reach out anytime with questions or to schedule a visit.
+
+Best regards,
+Gaven Collins
+Niello Audi`}
+              </div>
+            </div>
+
+            <div className="border rounded-2xl p-4 bg-gray-50">
+              <h2 className="font-bold text-lg mb-3">Call Script</h2>
+              <div className="text-sm whitespace-pre-wrap text-gray-700">
+{`"Hi Veronica, this is Gaven Collins with Niello Audi. I wanted to personally follow up regarding your interest in the 2023 Audi Q8 Premium Plus.
+
+I just wanted to see what questions you had and whether you'd like to come by and take a closer look at the vehicle. We also have additional inventory available if you'd like to compare options."`}
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-8 border-t pt-6">
+            <h2 className="text-2xl font-bold mb-4">How to Use This With ChatGPT</h2>
+
+            <div className="bg-black text-white rounded-2xl p-6 text-sm whitespace-pre-wrap overflow-auto">
+{`PROMPT TEMPLATE:
+
+"You are my automotive sales assistant.
+
+I work at Niello Audi. My job requires texting, emailing, and calling customers who submit leads.
+
+When I paste a lead summary:
+1. Generate a personalized text message
+2. Generate a professional email
+3. Generate a short phone call script
+
+Keep the tone professional, friendly, and engaging.
+Encourage appointments and test drives.
+Mention we have over 700 new and pre-owned vehicles when relevant.
+My signature should always be:
+
+Gaven Collins
+Niello Audi
+[Phone Number]
+
+Here is the lead summary:
+
+[PASTE SUMMARY HERE]"`}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  )
+}
